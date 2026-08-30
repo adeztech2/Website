@@ -1,0 +1,12 @@
+{
+  "name": "adez-tech-website",
+  "version": "1.0.0",
+  "description": "ADEZ TECH Website",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
