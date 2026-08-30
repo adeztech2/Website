@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment - ADEZ TECH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="auth-page">
+
+<div class="payment-box">
+
+  <div class="logo">ADEZ<span>TECH</span></div>
+
+  <h1>Payment</h1>
+
+  <div class="payment-summary">
+    <p>Service</p>
+    <strong id="paymentService">Service</strong>
+
+    <p>Quantity</p>
+    <strong id="paymentQuantity">0</strong>
+
+    <p>Total</p>
+    <strong id="paymentTotal">KSh 0.00</strong>
+  </div>
+
+  <h3>Select Payment Method</h3>
+
+  <button class="payment-method" onclick="payMpesa()">
+    📱 M-PESA
+  </button>
+
+  <button class="payment-method" onclick="payCard()">
+    💳 Card Payment
+  </button>
+
+  <p class="secure">
+    🔒 Payments should only be completed through an authorized
+    payment provider.
+  </p>
+
+  <a href="dashboard.html" class="back">
+    ← Back to Dashboard
+  </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
