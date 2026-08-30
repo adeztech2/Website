@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - ADEZ TECH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="dashboard-nav">
+
+  <div class="logo">ADEZ<span>TECH</span></div>
+
+  <button onclick="logout()" class="logout-btn">
+    Logout
+  </button>
+
+</header>
+
+<main class="dashboard">
+
+  <div class="welcome">
+    <p>WELCOME BACK</p>
+    <h1>Hello, <span id="userName">User</span> 👋</h1>
+    <p>Manage your ADEZ TECH account from your dashboard.</p>
+  </div>
+
+  <div class="dashboard-cards">
+
+    <div class="dashboard-card">
+      <span>💰</span>
+      <h3>Account Balance</h3>
+      <strong>KSh 0.00</strong>
+    </div>
+
+    <div class="dashboard-card">
+      <span>📦</span>
+      <h3>Total Orders</h3>
+      <strong>0</strong>
+    </div>
+
+    <div class="dashboard-card">
+      <span>⚡</span>
+      <h3>Active Orders</h3>
+      <strong>0</strong>
+    </div>
+
+  </div>
+
+  <section class="order-section">
+
+    <h2>Place an Order</h2>
+
+    <form id="orderForm">
+
+      <label>Choose Service</label>
+
+      <select id="service" required>
+        <option value="">Select a service</option>
+        <option>Social Media Growth</option>
+        <option>Digital Marketing</option>
+        <option>Social Media Promotion</option>
+        <option>Other Digital Service</option>
+      </select>
+
+      <label>Service Link / Details</label>
+
+      <input
+        id="serviceLink"
+        type="text"
+        placeholder="Enter link or service details"
+        required
+      >
+
+      <label>Quantity</label>
+
+      <input
+        id="quantity"
+        type="number"
+        min="1"
+        placeholder="Enter quantity"
+        required
+      >
+
+      <button class="primary-btn" type="submit">
+        Continue to Payment
+      </button>
+
+    </form>
+
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
